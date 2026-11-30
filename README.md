@@ -11,7 +11,7 @@ Keep these five files together at the repository root:
 
 | File | Purpose |
 | --- | --- |
-| `BQP_Improved_Classical.ipynb` | Classical grid and sine-basis solvers, accuracy checks, timings and physical time curves. |
+| `BQP_Classical.ipynb` | Classical grid and sine-basis solvers, accuracy checks, timings and physical time curves. |
 | `BQP_VQLS.ipynb` | Full ideal-expectation VQLS calculation, small measured Aer pilots and measurement-cost analysis. |
 | `regenerate_results.py` | Run the notebooks and export results for review and reporting. |
 | `requirements.txt` | Python package version ranges. |
