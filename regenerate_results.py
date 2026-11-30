@@ -298,7 +298,7 @@ def main():
         source, kind, directory, include = sys.argv[2:]
         return execute_worker(Path(source), kind, Path(directory), include == "yes")
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--classical", type=Path, default=ROOT / "BQP_Improved_Classical.ipynb")
+    parser.add_argument("--classical", type=Path, default=ROOT / "BQP_Classical.ipynb")
     parser.add_argument("--vqls", type=Path, default=ROOT / "BQP_VQLS.ipynb")
     parser.add_argument("--only", choices=["classical", "vqls"])
     parser.add_argument("--saved-outputs", action="store_true", help="Extract saved displays; do not execute code.")
